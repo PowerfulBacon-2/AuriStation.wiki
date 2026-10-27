@@ -44,10 +44,18 @@
 - Bills can be one-time which send a notification on payment.
 - Bills can be recurring/automated.
 - Bills have a name, a description, an amount, who they are paid by and who they are owed to.
+- Bills can be payment plans, which are paid in increments over time. Some expensive department items (namely, organs from medical) are purchased this way.
+- If a department cannot afford their payment plan, then they become unable to buy more items on the payment plan.
 
 ## Default Bills
 
 - Medical Insurance (Crew -> Medical)
+  - All non-human (including monkey -> human) organs are significantly weaker
+  - Normal organs are very expensive and can be brought through a medical department accessible payment plan.
+  - Organs may be paid through insurance for a specific person, which leases the organ to that person.
+  - If a leased organ leaves the body or is anywhere except them, then a bounty is put out to reclaim it by any means necessary.
+  - Organs purchased through the payment plan do not have this limitation and are owned by medical.
+  - The medical armoury hosts non-lethal weapons and emergency portable surgery equipment. One person in medical always spawns with a high weapon skill.
 - Power Bill (Companies -> Engineering)
   - Generated every 10 minutes, with 5 minutes to be paid
   - Starts as being set to auto-pay

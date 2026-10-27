@@ -75,3 +75,17 @@
 - Bank accounts keep a record of their transactions.
 - Companies have a tax history, which records incomes and expenses.
 - The HOP has a computer which compares the bank account over time with registered incomes and expenses.
+
+## Security
+
+- Security may issue arrest warrants
+- Lawyers can issue arrest warrants
+- Security are fined increasingly the longer that an arrest warrant created by the lawyers goes uncompleted
+- Minor and medium space law crimes can have bail requested, which allows immediate release if paid but a court date is created
+- Lawyers can allocate time for court sessions
+- Lawyers can hear evidence from the prosecution and defendant and issue the punishment, valid punishments are:
+  - Fine
+  - Department Arrest
+  - Prison
+  - Capital Punishment (Must be then authorised/stamped by the captain)
+- Lawyers can issue fines to departments for any reason, which lets them enforce their authority

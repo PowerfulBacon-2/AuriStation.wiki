@@ -46,3 +46,8 @@ Each royal faction that spawns will consist of someone that their faction suppor
 |Royal Usurper|Can be involved in royal usurper storylines, which have underground meetings and the desire to kill potential claimants to the throne. Exist if the throne is open and seeking a new king. Their group will be a target of all royal factions, leading them to have powerful enemies.|
 |Noble Offspring|Does not directly have noble blood, but belongs to a royal faction and has more wealth than the average crew. Their belonging to a royal faction means that they may need to perform tasks for the faction to maintain their standing or else be exiled.|
 |Imperial Faith|A follower of the crown religion, must follow certain covenants and deal with random religious related royalist things. Involved in weird technological/scientific practices that can seem like magic/acts of god. The royal church won't allow scientists to exam the technology to confirm this though.|
+
+### Technology
+
+- Royalist hardsuits, pristine with good upgrades such as armour. Technological weapons such as weaker variants of the energy sword (plasma sword?), but still with a preference on melee over ranged due to their shielded suits.
+- Members of the church have supportive abilities that are semi-magic: Deploying shields, stopping bullets, providing healing.

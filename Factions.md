@@ -52,6 +52,7 @@ Each royal faction that spawns will consist of someone that their faction suppor
 **Technology**
 - Royalist hardsuits, pristine with good upgrades such as armour. Technological weapons such as weaker variants of the energy sword (plasma sword?), but still with a preference on melee over ranged due to their shielded suits.
 - Members of the church have supportive abilities that are semi-magic: Deploying shields, stopping bullets, providing healing.
+- Quick deployments and reinforcements to the station via drop-pods, meaning they can get in without having a ship that other factions can raid/steal.
 
 **Wealth**
 - Royal factions start with, and produce relatively high amounts of wealth which means they are well-equipped.
@@ -61,3 +62,4 @@ Each royal faction that spawns will consist of someone that their faction suppor
 **Internal Struggles**
 - With multiple non-cooperative factions spawning, they will end up spending a lot of time fighting with each other
 - They may be aligned with people that are not aligned with the station, potentially giving traitors powerful allies and changelings a good target for impersonation.
+- If their claim to the throne is killed, then their faction will quickly collapse. Their funding will be lost, before members lose their alignment to the leader sending it into chaos.

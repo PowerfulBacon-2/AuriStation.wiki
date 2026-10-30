@@ -63,18 +63,18 @@
   - New junctions are added which subdivide the power grid. This lets engineering see how much power each part of the station is using, as well as remotely toggle which areas are receiving power.
   - A departments junction is cut off if the bill is not paid in time.
 - Station Tax (Companies -> Nanotrasen)
-  - Generated every 10 minutes, with 5 minutes to be paid
+  - Generated every 20 minutes, with 5 minutes to be paid
   - Profits-Expenses multiplied by a fixed tax percentage
 - Security Payment (Nanotrasen -> Security)
   - Automatically paid every 10 minutes.
   - Captain sets how much money the security department gets.
   - Should be noted that the captain can add a new automated payment to pay any department they want if they need funds.
 
-## Tax Tracking
+## Tax
 
-- Bank accounts keep a record of their transactions.
-- Companies have a tax history, which records incomes and expenses.
-- The HOP has a computer which compares the bank account over time with registered incomes and expenses.
+- Tax is calculated every 20 minutes.
+- If a companies budget increased in funds positively, then it pays tax on the profits.
+- When a company pays an employee, they have to pay tax on that transaction.
 
 ## Security
 

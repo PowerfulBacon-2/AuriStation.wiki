@@ -29,3 +29,4 @@ The station can perform the following communication actions:
 - Request support: Requests explicit support from the faction. This reduces the cost of the faction base spawning by 75%.
 
 # Factions
+

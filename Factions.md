@@ -30,3 +30,18 @@ The station can perform the following communication actions:
 
 # Factions
 
+## Royal Court
+
+The Royal Court is a collection of noble houses that serve a single ruler, though the sub-factions come with their own disputes and power-struggles. They are wealthy and hold a lot of power, with their hands in many companies and colonies. Multiple factions may spawn, and they are often smaller but these small teams are among the most powerful of all the factions.
+
+The factions present in the royal court may have interactions with regular crew based on their starting traits or political alignments, which can lead to conflicts spilling over into the station and getting out of hand if left unmanaged.
+
+Each royal faction that spawns will consist of someone that their faction supports who has a claim to the throne. This might not necessarily be the leader, an could be a member of the crew. There are also usurper factions who wish to take down the royal line and are generally considered traitors by all the royal factions.
+
+### Associated Traits/Backstories
+
+|Backstory|Link|
+|-|-|
+|Royal Bastard|The member of the crew has royal blood, which can make them involved with the royal factions. They may suddenly have a claim to the throne, which makes them a target or they may be a useful pawn of an existing faction looking to promote them|
+|Royal Usurper|Can be involved in royal usurper storylines, which have underground meetings and the desire to kill potential claimants to the throne. Exist if the throne is open and seeking a new king. Their group will be a target of all royal factions, leading them to have powerful enemies.|
+|Noble Offspring|Does not directly have noble blood, but belongs to a royal faction and has more wealth than the average crew. Their belonging to a royal faction means that they may need to perform tasks for the faction to maintain their standing or else be exiled.|
